@@ -1,0 +1,12 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1120" />
+      <stop offset="55%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#00D2FF" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1200V165C1050 215 850 130 600 175C350 220 150 140 0 180V0Z" fill="url(#bgGrad)" />
+  <text x="600" y="92" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="48" font-weight="700" letter-spacing="1">Vinay Panchal</text>
+  <text x="600" y="132" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="500">DevSecOps Engineer &amp; Cloud Solutions Architect</text>
+</svg>

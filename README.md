@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E293B,100:00D2FF&height=220&section=header&text=Vinay%20Panchal&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=20&descAlignY=60&font=Outfit&animation=twinkling" width="100%" />
+<!-- Header Banner -->
+<img src="./assets/header-banner.svg" width="100%" alt="Vinay Panchal - DevSecOps Engineer & Cloud Solutions Architect" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://github.com/Vinay-1301">
@@ -226,6 +226,6 @@ flowchart TB
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Vinay-1301&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E293B,100:00D2FF&height=120&section=footer" width="100%" />
+<img src="./assets/footer-banner.svg" width="100%" alt="Footer Banner" />
 
 </div>
